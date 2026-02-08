@@ -1,0 +1,15 @@
+sources:
+  - name: pg_dbt_db
+    description: "employees details are available in hr schema"
+    schema: public
+    tables:
+      - name: employees
+
+models:
+  - name: pg_dbt_db_employees
+    columns:
+      - name: job_id
+        description: "Employee job type"
+        data_tests:
+          - not_null
+          - test_pg_dbt_db_employees_is_it_prog
