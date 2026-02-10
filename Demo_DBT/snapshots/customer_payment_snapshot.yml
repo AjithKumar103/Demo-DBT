@@ -1,0 +1,13 @@
+snapshots:
+  - name: customer_payments_snapshot2
+    relation: source('demo_snst','customer_payments') # source('my_source', 'my_table') or ref('my_model')
+    config:
+      database: DBT_DB
+      schema: snapshots
+      strategy: timestamp
+      unique_key: payment_id
+      # check_cols: [column_name] | all
+      updated_at: last_updated
+      # snapshot_meta_column_names: dictionary
+      # dbt_valid_to_current: string
+      # hard_deletes: ignore | invalidate | new_record

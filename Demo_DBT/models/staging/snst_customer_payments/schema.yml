@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: demo_snst
+    database: DBT_DB
+    schema: staging
+    tables:
+      - name: customer_payments

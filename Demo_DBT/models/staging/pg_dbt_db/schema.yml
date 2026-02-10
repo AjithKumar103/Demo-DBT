@@ -7,6 +7,10 @@ sources:
 
 models:
   - name: pg_dbt_db_employees
+    config:
+      tags:
+        - "emp_mdl"
+        - "pg_emp"
     columns:
       - name: job_id
         description: "Employee job type"

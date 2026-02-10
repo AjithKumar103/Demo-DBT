@@ -1,3 +1,5 @@
+{{ config(tags=["emp","src_emp"]) }}
+
 with src_employees as (
   select * from {{ source('pg_dbt_db','employees') }}
 ),
